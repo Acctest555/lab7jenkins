@@ -1,0 +1,7 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/XMLSpecific-instance" xsi="http://maven.apache.og/POM/4.0.0 http://maven.apache.org/xsi/maven-4.0.0.xsd">
+   <modelVersion>4.0.0</modelVersion>
+   <groupId>com.example</groupId>
+   <artifactId>MavenDemo</artifactId>
+   <Version>1.0</Version>
+   <paging>jar</paging>
+</project>
